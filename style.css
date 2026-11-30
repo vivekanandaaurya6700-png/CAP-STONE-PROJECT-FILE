@@ -1,0 +1,434 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f9f4;
+    color: #26382a;
+}
+
+header {
+    background: #176b38;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+}
+
+.hero {
+    text-align: center;
+    padding: 90px 20px;
+    background: #dcefdc;
+}
+
+.hero h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+button {
+    background: #176b38;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+section {
+    padding: 45px 20px;
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    width: 250px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000015;
+}
+
+.card h3 {
+    color: #176b38;
+    margin-bottom: 12px;
+}
+
+footer {
+    background: #176b38;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.crop-search {
+    max-width: 500px;
+    margin: 25px auto;
+    padding: 0 10px;
+}
+
+.crop-search input {
+    width: 100%;
+    padding: 14px;
+    border: 2px solid #176b38;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+}
+
+.crop-search input:focus {
+    border-color: #269653;
+}
+
+#searchMessage {
+    margin-top: 10px;
+    color: #c0392b;
+    font-size: 14px;
+}
+
+.fertilizer-note {
+    margin-top: 25px;
+    color: #176b38;
+    font-size: 15px;
+    text-align: center;
+    line-height: 1.6;
+}
+
+#fertilizer .card {
+    transition: transform 0.3s ease;
+}
+
+#fertilizer .card:hover {
+    transform: translateY(-5px);
+}
+
+.weather-search {
+    max-width: 450px;
+    margin: 25px auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.weather-search input {
+    flex: 1;
+    min-width: 200px;
+    padding: 12px;
+    border: 2px solid #176b38;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+.weather-search button {
+    margin-top: 0;
+}
+
+.weather-card {
+    display: none;
+    background: white;
+    max-width: 400px;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000015;
+    line-height: 2;
+}
+
+.weather-card h3 {
+    color: #176b38;
+    margin-bottom: 15px;
+}
+
+#weatherMessage {
+    color: #176b38;
+    margin-top: 15px;
+}
+
+/* Market Price Section */
+
+.market-search {
+    max-width: 500px;
+    margin: 25px auto;
+    padding: 0 10px;
+}
+
+.market-search input {
+    width: 100%;
+    padding: 14px;
+    border: 2px solid #176b38;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    margin: 25px auto;
+}
+
+#marketTable {
+    width: 100%;
+    max-width: 900px;
+    margin: auto;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#marketTable th {
+    background: #176b38;
+    color: white;
+    padding: 16px;
+}
+
+#marketTable td {
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+
+#marketTable tbody tr:hover {
+    background: #e4f2e5;
+}
+
+.market-note {
+    color: #b45309;
+    font-size: 14px;
+    margin-top: 20px;
+}
+
+#marketMessage {
+    color: #176b38;
+    margin-top: 10px;
+}
+
+/* Contact Form Design */
+
+#contactForm {
+    max-width: 500px;
+    margin: 25px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#contactForm input,
+#contactForm textarea {
+    width: 100%;
+    padding: 14px;
+    border: 2px solid #176b38;
+    border-radius: 8px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+}
+
+#contactForm textarea {
+    resize: vertical;
+}
+
+#contactForm button {
+    width: 100%;
+    margin-top: 0;
+}
+
+#contactMessage {
+    color: #176b38;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+
+    .hero h2 {
+        font-size: 28px;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .weather-search {
+        flex-direction: column;
+    }
+
+    .weather-search input,
+    .weather-search button {
+        width: 100%;
+    }
+
+    .table-wrapper {
+        overflow-x: auto;
+    }
+
+    #marketTable {
+        min-width: 550px;
+    }
+
+    #contactForm {
+        width: 100%;
+    }
+}
+
+/* AI Crop Scanner Design */
+
+.scanner-box {
+    max-width: 650px;
+    margin: 30px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 3px 15px #00000015;
+}
+
+.scanner-box label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.scanner-box select {
+    width: 100%;
+    padding: 13px;
+    border: 2px solid #176b38;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.scanner-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.scanner-buttons button {
+    margin-top: 0;
+}
+
+#cameraBox {
+    margin: 20px 0;
+}
+
+#scannerVideo {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 12px;
+    background: #111;
+    display: block;
+    margin: 15px auto;
+}
+
+.preview-area {
+    margin: 20px auto;
+    text-align: center;
+}
+
+#scannerPreview {
+    display: block;
+    width: 100%;
+    max-width: 400px;
+    max-height: 350px;
+    object-fit: contain;
+    border-radius: 12px;
+    margin: auto;
+    background: #f4f9f4;
+}
+
+#analyzeCropButton {
+    width: 100%;
+    margin-top: 15px;
+}
+
+#analyzeCropButton:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+#scannerResult {
+    margin-top: 25px;
+    padding: 20px;
+    background: #eaf5e9;
+    border-radius: 10px;
+    line-height: 1.8;
+}
+
+#scannerResult h3 {
+    color: #176b38;
+    margin-bottom: 10px;
+}
+
+#scannerStatus {
+    margin-top: 15px;
+    color: #176b38;
+}
+
+.scanner-note {
+    margin-top: 20px;
+    font-size: 13px;
+    color: #777;
+    line-height: 1.6;
+}
+
+
+#cameraBox:not([hidden]) {
+    display: block !important;
+    margin: 20px auto;
+}
+
+#scannerVideo {
+    display: block !important;
+    width: 100%;
+    max-width: 450px;
+    min-height: 200px;
+    background: #222;
+    border-radius: 12px;
+    margin: 15px auto;
+}
