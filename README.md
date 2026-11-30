@@ -1,23 +1,11 @@
 # CAP-STONE-PROJECT-FILE
-# Capstone Project
-
-A web-based application built using HTML, CSS, and JavaScript.
-
 ## 📋 Overview
-[Provide a brief 2–3 sentence description of what your capstone project does, the problem it solves, or its main purpose.]
+**[Project Name]** is an interactive web application built with HTML, CSS, and JavaScript. It allows users to [insert main action, e.g., track daily tasks / calculate expenses / browse products] with a clean, user-friendly interface.
 
 ## ✨ Features
-- **[Feature 1]:** [Brief description of what this feature does]
-- **[Feature 2]:** [Brief description of what this feature does]
-- **[Feature 3]:** [Brief description of what this feature does]
-- **Responsive Design:** Adapts cleanly across desktop and mobile screen sizes.
-
-## 🛠️ Technologies Used
-- **HTML5** (`index.html`) – Page structure and semantic layout
-- **CSS3** (`style.css`) – Styling, layout, and responsive design
-- **JavaScript** (`script.js`) – Interactive functionality and DOM manipulation
-
-## 📂 Project Structure
+- **Interactive UI:** Dynamic updates and real-time feedback powered by vanilla JavaScript.
+- **Clean Layout:** Structured with semantic HTML5 and styled with modern CSS3.
+- **Responsive Design:** Adapts cleanly across desktop, tablet, and mobile screen sizes.
 ```text
 CAP-STONE-PROJECT-FILE/
 ├── index.html      # Main HTML entry point
