@@ -1,6 +1,6 @@
 # CAP-STONE-PROJECT-FILE
 ## 📋 Overview
-**[Project Name]** is an interactive web application built with HTML, CSS, and JavaScript. It allows users to [insert main action, e.g., track daily tasks / calculate expenses / browse products] with a clean, user-friendly interface.
+**smart agriculture** is an interactive web application built with HTML, CSS, and JavaScript. It allows users to [insert main action, e.g., track daily tasks / calculate expenses / browse products] with a clean, user-friendly interface.
 
 ## ✨ Features
 - **Interactive UI:** Dynamic updates and real-time feedback powered by vanilla JavaScript.
